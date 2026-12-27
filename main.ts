@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// The submitted sentence, kept verbatim.
+// The submitted sentence, kept exactly as written.
 const line = "Hire me: I once debugged myself at 3 AM, apologized to the logs, and still shipped before standup — I fail fast, confess faster, and never blame the cache twice.";
 
 // Re-check the kit gate at runtime so a bad edit fails here, not later.
